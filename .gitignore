@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AI Agent Specific (if applicable)
+.antigravity/
+.gemini/
+.geminirules
+.cursorrules
+
+# System
+Thumbs.db

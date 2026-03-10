@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and clean web application for visualizing sorting algorithms.">
+    <title>Sorting Algorithm Visualizer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-title">
+            <h1>Sorting Visualizer</h1>
+            <button id="theme-toggle" class="btn theme-btn">🌙 Dark Mode</button>
+        </div>
+        <div class="controls">
+            <div class="control-group">
+                <button id="generate-btn" class="btn primary-btn">Generate New Array</button>
+            </div>
+            
+            <div class="control-group sliders">
+                <div class="slider-container">
+                    <label for="size-slider">Array Size</label>
+                    <input type="range" id="size-slider" min="10" max="150" value="50">
+                </div>
+                <div class="slider-container">
+                    <label for="speed-slider">Wait Time</label>
+                    <input type="range" id="speed-slider" min="1" max="100" value="50">
+                </div>
+            </div>
+
+            <div class="control-group algorithms">
+                <button class="btn algo-btn" data-algo="bubble">Bubble Sort</button>
+                <button class="btn algo-btn" data-algo="selection">Selection Sort</button>
+                <button class="btn algo-btn" data-algo="insertion">Insertion Sort</button>
+                <button class="btn algo-btn" data-algo="merge">Merge Sort</button>
+                <button class="btn algo-btn" data-algo="quick">Quick Sort</button>
+            </div>
+
+            <div class="control-group">
+                <button id="sort-btn" class="btn action-btn">Sort!</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div id="visualization-container" class="visualization-container"></div>
+    </main>
+
+    <script src="js/algorithms.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
